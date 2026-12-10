@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire SK",
+  "description": "An esports-inspired battle royale gaming community hub featuring news, character showcases, weapon armory stats, video highlights, gallery art, and squad contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

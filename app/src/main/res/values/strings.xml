@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Free Fire SK</string>
+    <string name="hero_title">FREE FIRE SK</string>
+    <string name="hero_subtitle">ENTER THE BATTLE. BECOME THE LEGEND.</string>
+    <string name="hero_description">Welcome to FREE FIRE SK – Your Ultimate Gaming Destination.</string>
+    <string name="cta_explore_now">EXPLORE NOW</string>
+    <string name="cta_join_community">JOIN OUR COMMUNITY</string>
+    <string name="about_heading">ABOUT FREE FIRE SK</string>
+    <string name="about_description">FREE FIRE SK is a gaming community hub created for battle royale gaming fans. Explore gaming content, updates, character information, gameplay videos and community highlights.</string>
+    <string name="community_heading">JOIN THE FREE FIRE SK COMMUNITY</string>
+    <string name="footer_copyright">Copyright © 2026 FREE FIRE SK.</string>
+    <string name="footer_disclaimer">FREE FIRE SK is an independent fan-made gaming hub and is not officially affiliated with or endorsed by Garena.</string>
+</resources>
